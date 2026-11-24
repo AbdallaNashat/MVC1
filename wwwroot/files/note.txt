@@ -1,0 +1,1 @@
+This is my first MVC project. I have created a ProductController with a method GetProductById that returns a sample product. The Product model has properties for Id, Name, and Price. The Index view displays a welcome message for the Products page.
